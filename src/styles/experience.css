@@ -1,0 +1,407 @@
+/* ---------- Experience ---------- */
+
+.experience {
+  padding-bottom: clamp(80px, 8.5vw, 120px);
+}
+
+.exp-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.42fr) minmax(0, 1fr);
+  gap: 16px;
+  align-items: stretch;
+  margin-top: clamp(36px, 4.5vw, 56px);
+}
+
+.exp-role {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(24px, 3vw, 42px);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+
+.exp-role::before {
+  content: '';
+  position: absolute;
+  top: -170px;
+  right: -130px;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(200, 245, 63, 0.28), transparent 68%);
+  pointer-events: none;
+}
+
+.exp-role > * {
+  position: relative;
+  z-index: 1;
+}
+
+.exp-role-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.exp-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.exp-logo {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: 11px;
+  background: var(--ink);
+  color: var(--lime);
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.exp-identity .mini-label {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.exp-company {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.exp-company span {
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.exp-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bone);
+  font-family: var(--font-body);
+  font-size: 12.5px;
+  font-weight: 650;
+  letter-spacing: 0;
+  color: #3b3f36;
+  white-space: nowrap;
+}
+
+.exp-date::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--lime-deep);
+}
+
+.exp-title {
+  margin-top: 24px;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 2.9vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1.04;
+  letter-spacing: -0.042em;
+  color: var(--ink);
+}
+
+.exp-title span {
+  font-weight: 500;
+  color: #676c60;
+}
+
+.exp-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-top: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.exp-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.exp-meta .exp-meta-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--muted-2);
+}
+
+.exp-summary {
+  max-width: 640px;
+  margin-top: 16px;
+  font-size: 14.5px;
+  line-height: 1.66;
+  color: #4f5449;
+}
+
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 28px;
+  margin-top: 28px;
+}
+
+.pillar {
+  padding: 18px 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.pillar + .pillar {
+  /* keeps the two-column hairline rhythm consistent on wrap */
+  padding-top: 18px;
+}
+
+.pillar-icon {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin-bottom: 12px;
+  border-radius: 7px;
+  background: var(--ink);
+  color: var(--lime);
+}
+
+.pillar h4 {
+  font-family: var(--font-display);
+  font-size: 15.5px;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.pillar p {
+  margin-top: 5px;
+  font-size: 13px;
+  line-height: 1.62;
+  color: #575c51;
+}
+
+.exp-side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.exp-card {
+  padding: clamp(22px, 2.2vw, 28px);
+  border-radius: var(--radius);
+}
+
+.exp-edu {
+  flex: 1;
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+
+.exp-edu .card-top {
+  margin-bottom: 10px;
+}
+
+.edu-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 13px 0;
+}
+
+.edu-row--second {
+  padding-bottom: 0;
+  border-top: 1px solid var(--line);
+}
+
+.edu-degree {
+  font-family: var(--font-display);
+  font-size: clamp(1.12rem, 1.5vw, 1.32rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+.edu-school {
+  margin-top: 5px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.edu-result {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  flex-shrink: 0;
+  gap: 6px;
+  text-align: right;
+}
+
+.edu-period {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--muted-2);
+  white-space: nowrap;
+}
+
+.edu-score-pill {
+  display: inline-flex;
+  padding: 5px 10px;
+  border: 1px solid rgba(16, 18, 16, 0.14);
+  border-radius: 999px;
+  background: var(--lime);
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.edu-score-text {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 650;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.exp-certs {
+  border: 1px solid rgba(243, 241, 234, 0.08);
+  background: var(--dark);
+  color: var(--bone);
+}
+
+.exp-certs .card-top {
+  margin-bottom: 6px;
+}
+
+.cert-count {
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: var(--lime);
+  font-family: var(--font-body);
+  font-size: 11.5px;
+  font-weight: 750;
+  letter-spacing: 0;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.cert-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+}
+
+.cert-row + .cert-row {
+  padding-bottom: 0;
+  border-top: 1px solid var(--dark-line);
+}
+
+.cert-badge {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(200, 245, 63, 0.22);
+  border-radius: 10px;
+  background: rgba(200, 245, 63, 0.1);
+  color: var(--lime);
+}
+
+.cert-row strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: var(--bone);
+}
+
+.cert-row span:not(.cert-badge) {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--dark-muted);
+}
+
+.exp-resume {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 17px 18px 17px 20px;
+  border: 1px solid rgba(16, 18, 16, 0.16);
+  border-radius: var(--radius);
+  background: var(--lime);
+}
+
+.exp-resume strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 15.5px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.exp-resume span {
+  display: block;
+  margin-top: 2px;
+  font-size: 12.5px;
+  color: rgba(16, 18, 16, 0.74);
+}
+
+.btn-resume-dark {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 14px;
+  border-radius: 9px;
+  background: var(--ink);
+  color: var(--bone);
+  font-size: 12.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition:
+    transform 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.btn-resume-dark:hover {
+  transform: translateY(-2px);
+  background: #242a1f;
+}

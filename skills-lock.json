@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "frontend-design": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "high-converting-portfolio-builder": {
+      "commit": "4c2ea06aa2aba5465a0f088228283f34fc9dae5b",
+      "computedHash": "08860059d0818ac95918ef1253f41ddaa7d07f8dff376e5f1891a1261287345c",
+      "skillPath": "skills/design-ux/high-converting-portfolio-builder/SKILL.md",
+      "source": "Emmraan/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
