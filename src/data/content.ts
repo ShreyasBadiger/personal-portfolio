@@ -1,3 +1,5 @@
+const base = import.meta.env.BASE_URL;
+
 export const profile = {
   name: 'Shreyas Shankar Badiger',
   shortName: 'Shreyas Badiger',
@@ -8,8 +10,8 @@ export const profile = {
   location: 'Bengaluru, India',
   linkedin: 'https://www.linkedin.com/in/shreyas-badiger-3676a1287/',
   linkedinLabel: 'in/shreyas-badiger',
-  resume: '/Shreyas_Badiger_Resume.pdf',
-  resumeDocx: '/Shreyas_Badiger_Resume.docx',
+  resume: `${base}Shreyas_Badiger_Resume.pdf`,
+  resumeDocx: `${base}Shreyas_Badiger_Resume.docx`,
   currentRole: 'Junior Software Engineer — Data Science',
   currentCompany: 'Harman Connected Services (Wipro)',
 };
